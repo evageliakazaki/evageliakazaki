@@ -1,16 +1,56 @@
 ## Hi there 👋
 
-<!--
-**evageliakazaki/evageliakazaki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Evagelia Kazaki
 
-Here are some ideas to get you started:
+**Applied Informatics Graduate | Business & Systems Analysis | Software Development | UI/UX Design**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I am an Applied Informatics graduate from the University of Macedonia, with a strong interest in business analysis, requirements engineering, software design, and user experience.
+
+I enjoy understanding business needs, translating requirements into functional solutions, and designing intuitive applications.
+
+## Core Competencies
+
+- Business and Systems Analysis
+- Functional and Non-functional Requirements
+- Software Development Life Cycle (SDLC)
+- UML Modeling and Use Cases
+- Functional Testing and Technical Documentation
+- UI/UX Design and User Flows
+- Project Planning
+
+## Technical Skills
+
+**Web Development:** HTML, CSS, JavaScript, React (Basic)
+
+**Programming:** Java, Python (Basic), XML
+
+**Databases:** SQL (Foundational), MySQL, PostgreSQL, Firebase
+
+**Tools:** Figma, Visual Paradigm, Git, GitHub, Microsoft Office
+
+## Selected Projects
+
+| Project | Focus |
+| --- | --- |
+| [LuluFindy](https://github.com/evageliakazaki/LuluFindy) | Android Application Analysis & Development |
+| Travel Booking Application | Requirements Analysis, UML & Testing |
+| Study Planner | Application Analysis & Frontend Development |
+| CENDORA | E-commerce Development & UI/UX Design |
+
+## Currently Learning
+
+- CS50's Introduction to Databases with SQL
+- UI/UX Design with Figma
+- Business Analysis and Requirements Engineering
+
+## Education
+
+B.Sc. in Applied Informatics - Computer Science and Technology
+
+University of Macedonia, Greece
+
+## Career Interests
+
+Open to junior opportunities in Business Analysis, Systems Analysis, Analyst-Developer roles, and UX/UI Design.

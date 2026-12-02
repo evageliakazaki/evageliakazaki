@@ -35,7 +35,7 @@ I enjoy understanding business needs, translating requirements into functional s
 | Project | Focus |
 | --- | --- |
 | [LuluFindy](https://github.com/evageliakazaki/LuluFindy) | Android Application Analysis & Development |
-| Travel Booking Application | Requirements Analysis, UML & Testing |
+| [Travel Booking System](https://github.com/evageliakazaki/travel-booking-system) | Requirements Analysis, UML, Testing & Project Management |
 | [Study Planner](https://github.com/evageliakazaki/study-planner) | Application Analysis & Frontend Development |
 | CENDORA | E-commerce Development & UI/UX Design |
 

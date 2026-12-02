@@ -36,7 +36,7 @@ I enjoy understanding business needs, translating requirements into functional s
 | --- | --- |
 | [Travel Booking System](https://github.com/evageliakazaki/travel-booking-system) | Requirements Analysis, UML, Testing & Project Management |
 | [LuluFindy](https://github.com/evageliakazaki/LuluFindy) | Android Application Analysis & Development |
-| [CENDORA](https://github.com/evageliakazaki/cendora-site.git) | E-commerce Development & UI/UX Design |
+| [Candle Store](https://github.com/evageliakazaki/candle-store-demo) | Web Development & UI/UX Design |
 | [Study Planner](https://github.com/evageliakazaki/study-planner) | Application Analysis & Frontend Development |
 | [AlgoDungeon](https://github.com/evageliakazaki/algodungeon) | Educational Game Development, Unity & C# |
 

@@ -22,9 +22,9 @@ I enjoy understanding business needs, translating requirements into functional s
 
 ## Technical Skills
 
-**Web Development:** HTML, CSS, JavaScript, React (Basic)
+**Web Development:** HTML, XML, CSS, JavaScript, React (Basic),
 
-**Programming:** Java, Python (Basic), XML
+**Programming:** Java, Python (Basic),C#
 
 **Databases:** SQL (Foundational), MySQL, PostgreSQL, Firebase
 
@@ -36,7 +36,7 @@ I enjoy understanding business needs, translating requirements into functional s
 | --- | --- |
 | [Travel Booking System](https://github.com/evageliakazaki/travel-booking-system) | Requirements Analysis, UML, Testing & Project Management |
 | [LuluFindy](https://github.com/evageliakazaki/LuluFindy) | Android Application Analysis & Development |
-| CENDORA | E-commerce Development & UI/UX Design |
+| [CENDORA](https://github.com/evageliakazaki/cendora-site.git) | E-commerce Development & UI/UX Design |
 | [Study Planner](https://github.com/evageliakazaki/study-planner) | Application Analysis & Frontend Development |
 | [AlgoDungeon](https://github.com/evageliakazaki/algodungeon) | Educational Game Development, Unity & C# |
 
